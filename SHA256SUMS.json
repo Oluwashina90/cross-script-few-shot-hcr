@@ -1,9 +1,10 @@
 {
+  ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
   ".gitignore": "4b98a54ddf1f7033bf799a531f2065a1e889a56b68be71a436bee5b123e4f596",
   "CITATION.cff": "573d0a375f69ba29fc5c71ac14e105d92dac0823a327745ddeacf4d41a064aa4",
   "LICENSE": "f251036deb935a03a4f03adc86bf75b8d07d3625c11a94b5e7699d0899624876",
   "LICENSING.md": "fd5a7304ca7dada6055b121302a839cb8c929ab21a6a53628933c5384d527b8d",
-  "README.md": "12faf690572ee59fc52780c87ab000cfe0feabe80de633ee07dfe63d1c379689",
+  "README.md": "41cdc2ace6aaa43e95466ad16dd1e91a742e117e2508ba9ee47f4d52ab3279fa",
   "RELEASE_REVIEW.md": "87357d34570fe648aaf3f32776abeca59cba53ac0a539ecf49fc0227e13a3698",
   "analyze_registry.py": "700f094ae42fbc2d453ac9f07934eec6479ae7fdea41821499dfc7f8cf748f25",
   "audit/configuration_reconciliation.csv": "6dd1c58b8ad1c86c5e0b25acafee517de57696c5632d35290ebcebeb349a6c67",
@@ -344,6 +345,9 @@
   "historical/phase2c_visual_pilot.py": "05b951be37f6d19c548bbaee3b3b740d7ac12f272907d1161456a90b624cb373",
   "historical/tta_dataset_integrity.py": "1473fd7b67971c386226e5c9c29639a9f41f2fac10ffa61dc32fb1287d31a46d",
   "historical/tta_preprocessing.py": "a03e70e7900d668eab0b218a97b5945abab3a72a21745d64752969001d98a68b",
+  "notebooks/Augmentation_Study_2026.ipynb": "299a5e4749754be2832c0babd72ae89ccf39ad1c65006767e7704e9a1c86bd8a",
+  "notebooks/README.md": "494dc3af9887290d5a64a52a8bdda20d3c86b1c85a87688f73d62e49e72e38b2",
+  "notebooks/TTA_Production_Experiments_2026.ipynb": "ca005346d6847801b3c3e1754d9542f4e85d71150fe9af9ef303b2c8b354e367",
   "verify.py": "40757c6d03836e4c6db2b6563c0319de24869f04ada6d46cf5a36a86ea69adf8",
   "verify_configs.py": "7c82f44b1c4d7ab0d78f2268849801e80c00c33bddcbca9390e1959ffc47ed03",
   "verify_contrasts.py": "b84e9081c9967d0b2a0b930f8cbfc1e4605dcaa6e8ad12983f6e0c876f6cb5af"
