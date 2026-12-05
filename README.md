@@ -2,6 +2,24 @@
 
 Version 1.0.0 — historical source and aggregate evidence release.
 
+## Study overview
+The study evaluates cross-script few-shot transfer across Yorùbá, Chakma and Nepali using EfficientNet-B0 and DeiT-Tiny, five shot budgets (1, 5, 10, 20, 50) and three seeds. The production registry contains 18 full-data baselines, 90 ImageNet-initialized controls and 180 transfer experiments. Across 180 matched contrasts, 156 are positive and 24 negative, with a mean macro-F1 gain of 10.2336 percentage points. These are descriptive matched comparisons, not independent statistical observations.
+
+![Experimental framework](figures/experimental_framework.png)
+
+## Selected results
+![Few-shot learning curves](figures/F04_fewshot_learning_curves.png)
+
+![Transfer gain by shot](figures/F05A_transfer_gain_by_shot.png)
+
+![Architecture and direction](figures/F06_architecture_directional_heatmaps.png)
+
+![Robustness](figures/F08A_overall_robustness.png)
+
+![Computational efficiency](figures/computational_efficiency.png)
+
+See [all figures and source provenance](figures/README.md). Computational results describe the archived benchmark setting, not universal hardware performance.
+
 ## Verify archived results
 With Python 3.10 or later, from the extracted repository root, run:
 
