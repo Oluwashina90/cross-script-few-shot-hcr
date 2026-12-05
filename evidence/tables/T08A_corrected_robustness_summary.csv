@@ -1,0 +1,3 @@
+scenario,comparisons,preserved,mean_original_gain_pp,mean_restricted_gain_pp,mean_change_pp,preserved_pct,changed
+corrected_conservative,180,178,10.2335788220853,10.3778082156312,0.144229393545979,98.8888888888889,2
+corrected_experiment_specific,180,179,10.2335788220853,10.2531838215684,0.0196049994831172,99.4444444444444,1

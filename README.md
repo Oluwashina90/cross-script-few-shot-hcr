@@ -1,0 +1,28 @@
+# Cross-Script Few-Shot Learning for Low-Resource Handwritten Character Recognition
+
+Version 1.0.0 — historical source and aggregate evidence release.
+
+## Verify archived results
+With Python 3.10 or later, from the extracted repository root, run:
+
+```sh
+python verify.py
+python verify_configs.py
+python analyze_registry.py
+python verify_contrasts.py
+```
+
+These standard-library utilities verify package hashes, parse historical Python source without executing it, verify recovered configurations, and recalculate matched contrasts from archived metrics. Expected: 288 experiments, 90 controls, 180 contrasts, 156 positive and 24 negative, mean macro-F1 gain 10.2335788221 percentage points. They do not reproduce predictions from images.
+
+## Historical training source
+The historical directory contains unchanged recovered implementations. Do not run these scripts as-is: they assume historical Colab paths, data layout, checkpoints and GPU support. Never load untrusted checkpoints. One baseline resume path uses unrestricted deserialization. Exact per-run source attribution and end-to-end training reproduction have not been established. See environment_observed.txt for observed versions, not a validated installation lockfile. Eight original standalone configurations are missing; see audit/configuration_reconciliation.csv. No replacements have been fabricated.
+
+## Evidence and availability
+The evidence directory contains selected archived tables, production metrics and computational benchmarking records. Sensitivity summaries are archived results, not newly recomputed here. Original images, frozen manifests, few-shot manifests, held-out predictions and checkpoints are not included in this package. A separate evidence archive is required for prediction-level verification. Third-party images are not redistributed. YARS: https://github.com/Oluwashina90/YORUBA-HANDWRITTEN-CHARACTER-DATABASE
+
+Chakma: https://doi.org/10.17632/rzjphbvz9f.6
+
+Nepali: https://www.kaggle.com/bishwaghimire/datasets (uploader listing; exact dataset identifier unresolved).
+
+## Release status
+Original code: MIT. Original evidence and documentation: CC BY 4.0. See LICENSE and RELEASE_REVIEW.md. DOI pending until deposited.

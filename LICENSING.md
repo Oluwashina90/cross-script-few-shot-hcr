@@ -1,0 +1,1 @@
+Original Python source is MIT licensed. Original experimental evidence, configuration records and research documentation are licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode. This does not grant rights to third-party datasets, dependencies or pretrained weights. No third-party images are included.

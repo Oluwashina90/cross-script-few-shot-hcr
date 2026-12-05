@@ -1,0 +1,4 @@
+identity,control_identity,target,dataset,model,source,seed,shots,scenario,excluded,retained,original_gain_pp,restricted_gain_pp,change_pp,original_direction,restricted_direction,direction_preserved
+row_149,row_147,Chakma,Chakma,DeiT-Tiny,Nepali,42,50,corrected_conservative,1821,3493,-0.0932458162160143,0.0805387304270599,0.173784546643074,-1,1,False
+row_154,row_153,Chakma,Chakma,DeiT-Tiny,Yoruba,123,5,corrected_conservative,1821,3493,-1.508638698271,0.0968929566156462,1.60553165488665,-1,1,False
+row_179,row_177,Chakma,Chakma,DeiT-Tiny,Nepali,2026,50,corrected_experiment_specific,236,5078,-0.0083072457740418,0.0116437169509708,0.0199509627250127,-1,1,False

@@ -1,0 +1,20 @@
+{
+  "dataset": "YARS",
+  "model": "efficientnet_b0",
+  "seed": 123,
+  "manifest_sha256": "6adf7caf1e5eca5c4c8fdf8f5d90245d94d5836b746acf31aeef1d8076a34a2b",
+  "batch_size": 64,
+  "image_size": 224,
+  "max_epochs": 30,
+  "patience": 5,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "eta_min": 1e-06,
+  "scheduler": "CosineAnnealingLR",
+  "optimizer": "AdamW",
+  "precision": "BF16",
+  "preprocessing": "Resize224_ToTensor_ImageNetNormalize",
+  "augmentation": "none",
+  "selection": "validation_macro_f1",
+  "sampler": "epoch_seeded_randperm_v1"
+}

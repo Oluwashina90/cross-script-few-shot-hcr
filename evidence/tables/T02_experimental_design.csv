@@ -1,0 +1,12 @@
+experimental_factor,configuration
+Target datasets,3
+Architectures,2
+Random seeds,"42, 123, 2026"
+Shots per class,"1, 5, 10, 20, 50"
+Full-data baselines,18
+ImageNet few-shot controls,90
+Cross-script few-shot experiments,180
+Total production experiments,288
+Matched transfer contrasts,180
+Corrected sensitivity comparisons,360
+Primary metric,Held-out macro-F1

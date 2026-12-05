@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it."
+title: "Cross-Script Few-Shot Learning for Low-Resource Handwritten Character Recognition"
+type: software
+authors:
+  - family-names: Oyeniran
+    given-names: Oluwashina Akinloye
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Oluwashina90/cross-script-few-shot-hcr"

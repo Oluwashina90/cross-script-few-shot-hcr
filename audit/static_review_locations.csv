@@ -1,0 +1,42 @@
+file,line,text
+historical/augmentation_study_2026/experiment_code/baseline_runner_v1.py,23,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/experiment_code/baseline_runner_v1.py,25,"CACHE = Path(""/content/augmentation_study_2026/images"")"
+historical/augmentation_study_2026/experiment_code/baseline_runner_v1.py,400,ckpt = torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v1.py,17,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v1.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v1.py,102,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v2.py,17,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v2.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v2.py,102,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v3.py,17,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v3.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v3.py,102,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v4.py,17,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v4.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v4.py,102,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v5.py,17,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v5.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v5.py,102,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v6.py,17,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v6.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_batch_controller_v6.py,102,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_chakma_batch_controller_v1.py,16,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_chakma_batch_controller_v1.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_chakma_batch_controller_v1.py,172,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_chakma_batch_controller_v2.py,16,"ROOT = Path(""/content/drive/MyDrive/TTA_November_2026"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_chakma_batch_controller_v2.py,20,"CACHE = Path(""/content/stage4_verified_image_cache"")"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_chakma_batch_controller_v2.py,172,"return torch.load(path, map_location=""cpu"", weights_only=True)"
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_chakma_deit_tiny_v1.py,36,return torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_chakma_deit_tiny_v1.py,112,"""/content/drive/MyDrive/TTA_November_2026/"""
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_chakma_efficientnet_v1.py,36,return torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_chakma_efficientnet_v1.py,112,"""/content/drive/MyDrive/TTA_November_2026/"""
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_chakma_efficientnet_v2.py,36,return torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_chakma_efficientnet_v2.py,112,"""/content/drive/MyDrive/TTA_November_2026/"""
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_deit_tiny_v1.py,36,return torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_deit_tiny_v1.py,112,"""/content/drive/MyDrive/TTA_November_2026/"""
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_nepali_deit_tiny_v1.py,36,return torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_nepali_deit_tiny_v1.py,112,"""/content/drive/MyDrive/TTA_November_2026/"""
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_nepali_efficientnet_v1.py,36,return torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_nepali_efficientnet_v1.py,112,"""/content/drive/MyDrive/TTA_November_2026/"""
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_restored_v1.py,36,return torch.load(
+historical/augmentation_study_2026/stage4_batch_execution/stage4_training_restored_v1.py,112,"""/content/drive/MyDrive/TTA_November_2026/"""

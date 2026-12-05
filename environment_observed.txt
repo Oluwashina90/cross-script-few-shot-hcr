@@ -1,0 +1,9 @@
+Observed historical GPU environment (not a tested lockfile):
+Python 3.13.16
+torch 2.14.1+cu130
+torchvision 0.29.1+cu130
+timm 1.0.31
+CUDA 13.0
+numpy 2.4.6
+pandas 2.2.3
+Other observed imports require validation; no installation attempted.

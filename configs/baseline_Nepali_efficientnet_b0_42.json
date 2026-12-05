@@ -1,0 +1,20 @@
+{
+  "dataset": "Nepali",
+  "model": "efficientnet_b0",
+  "seed": 42,
+  "manifest_sha256": "0ef70e004c1691ab1753455eb7d1b28e21b77610254d9e69f9ec59c2fe6a8a82",
+  "batch_size": 64,
+  "image_size": 224,
+  "max_epochs": 30,
+  "patience": 5,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "eta_min": 1e-06,
+  "scheduler": "CosineAnnealingLR",
+  "optimizer": "AdamW",
+  "precision": "BF16",
+  "preprocessing": "Resize224_ToTensor_ImageNetNormalize",
+  "augmentation": "none",
+  "selection": "validation_macro_f1",
+  "sampler": "epoch_seeded_randperm_v1"
+}

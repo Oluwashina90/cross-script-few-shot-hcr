@@ -1,0 +1,5 @@
+dataset,images,classes,train,validation,test
+Yoruba (YARS),12448,35,8692,1849,1907
+Chakma,35928,48,25346,5268,5314
+Nepali,119409,58,83544,17359,18506
+Total,167785,141,117582,24476,25727

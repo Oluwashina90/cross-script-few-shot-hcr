@@ -1,0 +1,20 @@
+{
+  "dataset": "Chakma",
+  "model": "efficientnet_b0",
+  "seed": 42,
+  "manifest_sha256": "4e4ae6e2f31217fe5eb56c6a45cf41fb56892279d350b0914ad39fea777dcd06",
+  "batch_size": 64,
+  "image_size": 224,
+  "max_epochs": 30,
+  "patience": 5,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "eta_min": 1e-06,
+  "scheduler": "CosineAnnealingLR",
+  "optimizer": "AdamW",
+  "precision": "BF16",
+  "preprocessing": "Resize224_ToTensor_ImageNetNormalize",
+  "augmentation": "none",
+  "selection": "validation_macro_f1",
+  "sampler": "epoch_seeded_randperm_v1"
+}
